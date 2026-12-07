@@ -1,0 +1,24 @@
+{
+  "languages": {
+    "JavaScript": {
+      "format_on_save": "on",
+      "formatter": "auto",
+      "prettier": { "allowed": true }
+    },
+    "TypeScript": {
+      "format_on_save": "on",
+      "formatter": "auto",
+      "prettier": { "allowed": true }
+    },
+    "JSON": {
+      "format_on_save": "on",
+      "formatter": "auto",
+      "prettier": { "allowed": true }
+    },
+    "JSONC": {
+      "format_on_save": "on",
+      "formatter": "auto",
+      "prettier": { "allowed": true }
+    }
+  }
+}
